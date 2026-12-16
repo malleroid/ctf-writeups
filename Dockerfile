@@ -1,4 +1,4 @@
-FROM rust:alpine@sha256:2f8c15e04967a212aa08ed42123f793030e0db65b3d5da840b54cc48ef4bd51b AS builder
+FROM rust:alpine@sha256:c6960dd750ad4a06efd73e75447531ad775fd0c29922c20760af6cb3828b8012 AS builder
 
 # renovate: datasource=crate depName=mdbook
 ARG MDBOOK_VERSION=0.5.1
